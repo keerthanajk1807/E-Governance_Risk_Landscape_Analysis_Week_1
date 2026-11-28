@@ -11,6 +11,7 @@ This report looks at the cyber risks facing digital government services. It iden
 ## Contents
 
 - `Risk_Landscape_Analysis_E-Governance.docx` - the full report
+-  `Risk_Landscape_Analysis_E-Governance.pdf` - the full report in PDF format
 
 ## Report sections
 
